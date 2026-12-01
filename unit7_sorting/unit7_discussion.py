@@ -149,7 +149,7 @@ def main():
     merge_srt_lst = merge_sort(unsorted_lst)
 
     # Clearly labels and displays all results.
-    print(f"Bubble Sort Results: {bubble_srt_lst}\n\n")
+    print(f"Bubble Sort Results: {bubble_srt_lst}\n")
     print(f"Merge Sort Results: {merge_srt_lst}\n\n")
 
 
@@ -182,11 +182,11 @@ def main():
     merge_srt_lst = merge_sort(unsorted_lst)
 
     # Clearly labels and displays all results.
-    print(f"Bubble Sort Results: {bubble_srt_lst}\n\n")
+    print(f"Bubble Sort Results: {bubble_srt_lst}\n")
     print(f"Merge Sort Results: {merge_srt_lst}\n\n")
 
     # ===============================
-    # TODO (Student): EDGE CASES
+    # EDGE CASES
     # ===============================
     #
     # Demonstrate at least two edge cases.
@@ -202,6 +202,51 @@ def main():
 
     print("\n=== EDGE CASE TESTS ===")
     print("TODO: Demonstrate and explain edge cases.")
+
+    # - Empty list
+    empty_lst = []
+    bubble_srt_lst_empty = bubble_sort(empty_lst)
+    merge_srt_lst_empty = merge_sort(empty_lst)
+
+    print("Empty List")
+    print(f"Bubble Sort Results: {bubble_srt_lst_empty}\n")
+    print(f"Merge Sort Results: {merge_srt_lst_empty}\n\n")
+
+    # - Already sorted list
+    sorted_lst = [2,5,9,12,65,89,100]
+    bubble_srt_lst_sorted = bubble_sort(sorted_lst)
+    merge_srt_lst_sorted = merge_sort(sorted_lst)
+
+    print("Already Sorted List")
+    print(f"Bubble Sort Results: {bubble_srt_lst_sorted}\n")
+    print(f"Merge Sort Results: {merge_srt_lst_sorted}\n\n")
+
+    # - Reverse-sorted list
+    reverse_sorted_lst = [100, 96, 88, 73, 66, 53, 10, 6, 1]
+    bubble_srt_lst_rvrs_srtd = bubble_sort(reverse_sorted_lst)
+    merge_srt_lst_rvrs_srtd = merge_sort(reverse_sorted_lst)
+
+    print("Reverse Sorted List")
+    print(f"Bubble Sort Results: {bubble_srt_lst_rvrs_srtd}\n")
+    print(f"Merge Sort Results: {merge_srt_lst_rvrs_srtd}\n\n")
+
+    # - List with duplicate values
+    duplicate_vals_lst = [1, 96, 88, 73,88, 53, 10, 6, 1]
+    bubble_srt_lst_duplicates = bubble_sort(duplicate_vals_lst)
+    merge_srt_lst_duplicates = merge_sort(duplicate_vals_lst)
+
+    print("List With Duplicate Values")
+    print(f"Bubble Sort Results: {bubble_srt_lst_duplicates}\n")
+    print(f"Merge Sort Results: {merge_srt_lst_duplicates}\n\n")
+
+    # - Single-element list
+    single_item_lst = [88]
+    bubble_srt_lst_single = bubble_sort(single_item_lst)
+    merge_srt_lst_single = merge_sort(single_item_lst)
+
+    print("Single-Element List")
+    print(f"Bubble Sort Results: {bubble_srt_lst_single}\n")
+    print(f"Merge Sort Results: {merge_srt_lst_single}\n\n")
 
 
 
