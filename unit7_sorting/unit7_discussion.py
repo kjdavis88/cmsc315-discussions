@@ -123,7 +123,7 @@ def main():
     print("=== UNIT 7: SORTING ALGORITHMS ===")
 
     # ===============================
-    # TODO (Student): DATASET #1
+    # DATASET #1
     # ===============================
     #
     # Requirements:
@@ -157,7 +157,7 @@ def main():
 
 
     # ===============================
-    # TODO (Student): DATASET #2
+    # DATASET #2
     # ===============================
     #
     # Requirements:
@@ -168,6 +168,22 @@ def main():
 
     print("\n=== DATASET #2 ===")
     print("TODO: Create a second dataset and compare sorting results.")
+
+    # Creates an unsorted list containing at least 7 values.
+    unsorted_lst = [66, 32, 8, 1, 652, 6, 49, 3]
+
+    # Displays the original list.
+    print(f"Original list: {unsorted_lst}\n")
+
+    # Sorts the list using Bubble Sort.
+    bubble_srt_lst = bubble_sort(unsorted_lst)
+
+    # Sorts the same list using Merge Sort.
+    merge_srt_lst = merge_sort(unsorted_lst)
+
+    # Clearly labels and displays all results.
+    print(f"Bubble Sort Results: {bubble_srt_lst}\n\n")
+    print(f"Merge Sort Results: {merge_srt_lst}\n\n")
 
     # ===============================
     # TODO (Student): EDGE CASES
