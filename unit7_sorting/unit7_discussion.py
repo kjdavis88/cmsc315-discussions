@@ -136,6 +136,26 @@ def main():
     print("\n=== DATASET #1 ===")
     print("TODO: Create an unsorted dataset and test both sorting algorithms.")
 
+    # Creates an unsorted list containing at least 7 values.
+    unsorted_lst = [99, 13, 4, 65, 35, 46, 88, 1]
+
+    # Displays the original list.
+    print(f"Original list: {unsorted_lst}\n")
+
+    # Sorts the list using Bubble Sort.
+    bubble_srt_lst = bubble_sort(unsorted_lst)
+
+    # Sorts the same list using Merge Sort.
+    merge_srt_lst = merge_sort(unsorted_lst)
+
+    # Clearly labels and displays all results.
+    print(f"Bubble Sort Results: {bubble_srt_lst}\n\n")
+    print(f"Merge Sort Results: {merge_srt_lst}\n\n")
+
+
+
+
+
     # ===============================
     # TODO (Student): DATASET #2
     # ===============================
