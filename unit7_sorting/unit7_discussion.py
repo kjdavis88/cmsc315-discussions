@@ -82,7 +82,31 @@ def merge(left, right):
     - Return the merged sorted list.
     - Add meaningful comments.
     """
-    pass
+    merged = []
+
+    # Used as index for left
+    i = 0
+
+    # Used as index for right
+    j = 0
+
+    # Compare both items and appends the smaller to the merged list.
+    while i < len(left) and j < len(right):
+        if left[i] <= right[j]:
+            merged.append(left[i])
+            i += 1
+        else:
+            merged.append(right[j])
+            j += 1
+
+    # This will append the rest of left if any are left
+    merged.extend(left[i:])
+
+    # This will append the rest of right if any are left
+    merged.extend(right[j:])
+
+    return merged
+
 
 
 def main():
