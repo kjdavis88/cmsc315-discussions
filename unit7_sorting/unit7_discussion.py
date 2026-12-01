@@ -55,7 +55,6 @@ def bubble_sort(lst):
 
 def merge_sort(lst):
     """
-    TODO (Student):
     Implement Merge Sort.
 
     Requirements:
@@ -67,12 +66,23 @@ def merge_sort(lst):
     - Add meaningful comments.
 
     """
-    pass
+
+    # Returns the list if there are 1 or no items in the list.
+    if len(lst) <= 1:
+        return lst
+
+    # Gets the midpoint.
+    midpoint = len(lst)//2
+
+    # Split the list recursively.
+    left = merge_sort(lst[:midpoint])
+    right = merge_sort(lst[midpoint:])
+
+    return merge(left, right)
 
 
 def merge(left, right):
     """
-    TODO (Student):
     Implement the merge step used by Merge Sort.
 
     Requirements:
