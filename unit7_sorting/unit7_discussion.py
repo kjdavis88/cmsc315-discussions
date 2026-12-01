@@ -16,7 +16,6 @@ understanding of algorithm efficiency and behavior.
 
 def bubble_sort(lst):
     """
-    TODO (Student):
     Implement Bubble Sort.
 
     Requirements:
@@ -28,7 +27,30 @@ def bubble_sort(lst):
     - Add meaningful comments.
 
     """
-    pass
+
+    # Copy of the original list.
+    lst_copy = lst.copy()
+    lst_len = len(lst_copy)
+
+    # Outer loop to go through value
+    for i in range(lst_len):
+        # Allows for tracking if a swap happened.
+        swapped = False
+
+        # Inner loop to compare adjacent values
+        for j in range(0, lst_len - i - 1):
+            # Compares adjacent values and swaps if value on the left is higher
+            # than value on the right.
+            if lst_copy[j] > lst_copy[j+1]:
+                lst_copy[j], lst_copy[j+1] = lst_copy[j+1], lst_copy[j]
+                swapped = True
+
+
+        # List is sorted if no swaps happened.
+        if not swapped:
+            break
+    # Returns sorted list
+    return lst_copy
 
 
 def merge_sort(lst):
