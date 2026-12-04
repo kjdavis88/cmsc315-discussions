@@ -33,8 +33,26 @@ def bfs(graph, start):
     - How BFS differs from depth-first traversal.
     """
 
-    pass
+    if start not in graph:
+        return []
 
+    visited = {start}
+
+    visit_ord = []
+
+    item_queue = deque([start])
+
+    while item_queue:
+
+        current = item_queue.popleft()
+        visit_ord.append(current)
+
+        for neighbor in graph.get(current, []):
+            if neighbor not in visited:
+                visited.add(neighbor)
+                item_queue.append(neighbor)
+
+    return visit_ord
 
 def main():
     print("=== UNIT 8: BREADTH-FIRST SEARCH ===")
@@ -52,6 +70,16 @@ def main():
 
     print("\n=== GRAPH STRUCTURE ===")
     print("TODO: Create and display a graph.")
+
+    campus = {
+        "Library": ["Cafeteria", "Main Office"],
+        "Dorms": ["Auditorium", "Gym", "Main Office"],
+        "Cafeteria": ["Science Hall", "Library"],
+        "Main Office": ["Dorms", "Library"],
+        "Science Hall": ["Cafeteria"],
+        "Gym": ["Dorms", "Auditorium"],
+        "Auditorium": ["Dorms", "Gym"]
+    }
 
     # ===============================
     # TODO (Student): BFS TRAVERSAL
