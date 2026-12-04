@@ -81,6 +81,11 @@ def main():
         "Auditorium": ["Dorms", "Gym"]
     }
 
+    print("Campus Graph:")
+    for building, neighbors in campus.items():
+        paths = ", ".join(neighbors)
+        print(f"{building} -> {paths}")
+
     # ===============================
     # TODO (Student): BFS TRAVERSAL
     # ===============================
@@ -95,6 +100,21 @@ def main():
 
     print("\n=== BFS TRAVERSAL ===")
     print("TODO: Perform and explain BFS traversal.")
+
+    start_point = "Library"
+
+    starting_order = bfs(campus, start_point)
+
+    print(f"Original Path = {start_point}\n {" -> ".join(starting_order)}")
+
+    campus["Library"].append("Gym")
+    campus["Gym"].append("Library")
+    campus["Computer Lab"] = ["Science Hall"]
+    campus["Science Hall"].append("Computer Lab")
+
+    new_order = bfs(campus, start_point)
+
+    print(f"New Path = {start_point}\n {" -> ".join(new_order)}")
 
     # ===============================
     # TODO (Student): EDGE CASES
