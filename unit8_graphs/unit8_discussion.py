@@ -134,7 +134,14 @@ def main():
     print("\n=== EDGE CASE TESTS ===")
     print("TODO: Demonstrate and explain edge cases.")
 
+    # Start from a different node.
+    new_start_point = "Science Hall"
 
+    print(f"Path = {new_start_point}\n {" -> ".join(bfs(campus, new_start_point))}")
+
+    # Handle a missing start node safely
+    missing_node = "Track"
+    print(f"Missing Node Path = {missing_node}\n {" -> ".join(bfs(campus, missing_node))}")
 
 if __name__ == "__main__":
     main()
